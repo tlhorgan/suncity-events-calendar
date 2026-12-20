@@ -9,8 +9,8 @@ BEGIN:VEVENT
 SUMMARY:Board Meeting
 DTSTART:20270126T090000
 DTEND:20270126T100000
-DTSTAMP:20261219T155817Z
-UID:2691843863006329111@suncity-events
+DTSTAMP:20261220T161528Z
+UID:2039722206582746277@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/board-meeting-4
 URL:https://suncityhoa.org/events/board-meeting-4
 END:VEVENT
@@ -18,8 +18,8 @@ BEGIN:VEVENT
 SUMMARY:Christmas - Office Closed
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261219T155821Z
-UID:6859243949042142708@suncity-events
+DTSTAMP:20261220T161532Z
+UID:4988921689695681520@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/christmas-office-closed
 URL:https://suncityhoa.org/events/christmas-office-closed
 END:VEVENT
@@ -27,8 +27,8 @@ BEGIN:VEVENT
 SUMMARY:Day of Service
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
-DTSTAMP:20261219T155830Z
-UID:2403281585397897216@suncity-events
+DTSTAMP:20261220T161536Z
+UID:4210668631635620641@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/day-of-service-2
 URL:https://suncityhoa.org/events/day-of-service-2
 END:VEVENT
@@ -36,8 +36,8 @@ BEGIN:VEVENT
 SUMMARY:Free Workshop: Considering a Senior Living Community
 DTSTART:20270324T100000
 DTEND:20270324T120000
-DTSTAMP:20261219T155918Z
-UID:8721985653535328156@suncity-events
+DTSTAMP:20261220T161613Z
+UID:8751529104221460798@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/free-workshop-considerin
  g-a-senior-living-community-10
 URL:https://suncityhoa.org/events/free-workshop-considering-a-senior-livin
@@ -47,8 +47,8 @@ BEGIN:VEVENT
 SUMMARY:Free Workshop: Considering a Senior Living Community
 DTSTART:20270422T100000
 DTEND:20270422T120000
-DTSTAMP:20261219T155919Z
-UID:3058708159466353479@suncity-events
+DTSTAMP:20261220T161614Z
+UID:3464689277100968651@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/free-workshop-considerin
  g-a-senior-living-community-11
 URL:https://suncityhoa.org/events/free-workshop-considering-a-senior-livin
@@ -58,8 +58,8 @@ BEGIN:VEVENT
 SUMMARY:Free Workshop: Considering a Senior Living Community
 DTSTART:20270518T100000
 DTEND:20270518T120000
-DTSTAMP:20261219T155922Z
-UID:7783442081391099636@suncity-events
+DTSTAMP:20261220T161615Z
+UID:3444935709152023413@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/free-workshop-considerin
  g-a-senior-living-community-12
 URL:https://suncityhoa.org/events/free-workshop-considering-a-senior-livin
@@ -69,8 +69,8 @@ BEGIN:VEVENT
 SUMMARY:Free Workshop: Considering a Senior Living Community
 DTSTART:20270623T100000
 DTEND:20270623T120000
-DTSTAMP:20261219T155923Z
-UID:4654613721771795673@suncity-events
+DTSTAMP:20261220T161616Z
+UID:1847086801449965915@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/free-workshop-considerin
  g-a-senior-living-community-13
 URL:https://suncityhoa.org/events/free-workshop-considering-a-senior-livin
@@ -80,8 +80,8 @@ BEGIN:VEVENT
 SUMMARY:Free Workshop: Considering a Senior Living Community
 DTSTART:20270121T100000
 DTEND:20270121T120000
-DTSTAMP:20261219T155934Z
-UID:938719728306429217@suncity-events
+DTSTAMP:20261220T161623Z
+UID:1460769602207882887@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/free-workshop-considerin
  g-a-senior-living-community-8
 URL:https://suncityhoa.org/events/free-workshop-considering-a-senior-livin
@@ -91,8 +91,8 @@ BEGIN:VEVENT
 SUMMARY:Free Workshop: Considering a Senior Living Community
 DTSTART:20270224T100000
 DTEND:20270224T120000
-DTSTAMP:20261219T155935Z
-UID:5322443514466733724@suncity-events
+DTSTAMP:20261220T161624Z
+UID:8227061831168406658@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/free-workshop-considerin
  g-a-senior-living-community-9
 URL:https://suncityhoa.org/events/free-workshop-considering-a-senior-livin
@@ -103,8 +103,8 @@ SUMMARY:Free Workshop: Safer Home\, Stronger You: Your 2027 Independence P
  lan
 DTSTART:20270114T120000
 DTEND:20270114T133000
-DTSTAMP:20261219T160046Z
-UID:3414796942265546920@suncity-events
+DTSTAMP:20261220T161705Z
+UID:6618365599436382401@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/free-workshop-safer-home
  -stronger-you-your-2027-independence-plan
 URL:https://suncityhoa.org/events/free-workshop-safer-home-stronger-you-yo
@@ -114,8 +114,8 @@ BEGIN:VEVENT
 SUMMARY:Meeting: Clair Haven Condo Association Annual General Meeting
 DTSTART:20270118T010000
 DTEND:20270118T143000
-DTSTAMP:20261219T160133Z
-UID:8753664623382616837@suncity-events
+DTSTAMP:20261220T161733Z
+UID:4778086979798522950@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/meeting-clair-haven-cond
  o-association-annual-general-meeting
 URL:https://suncityhoa.org/events/meeting-clair-haven-condo-association-an
@@ -125,8 +125,8 @@ BEGIN:VEVENT
 SUMMARY:Merry and Bright Community Choice Voting Ends
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261219T160138Z
-UID:6400866115906768808@suncity-events
+DTSTAMP:20261220T161736Z
+UID:7703719001769507133@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/merry-and-bright-communi
  ty-choice-voting-ends
 URL:https://suncityhoa.org/events/merry-and-bright-community-choice-voting
@@ -136,8 +136,8 @@ BEGIN:VEVENT
 SUMMARY:Merry and Bright Winners Announced
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261219T160140Z
-UID:7260583722169975809@suncity-events
+DTSTAMP:20261220T161738Z
+UID:8450758933389492771@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/merry-and-bright-winners
  -announced
 URL:https://suncityhoa.org/events/merry-and-bright-winners-announced
@@ -146,8 +146,8 @@ BEGIN:VEVENT
 SUMMARY:Office Closed - Christmas
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271225
-DTSTAMP:20261219T160212Z
-UID:1819696571864759208@suncity-events
+DTSTAMP:20261220T161755Z
+UID:7613846520885040310@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/office-closed-christmas-
  2
 URL:https://suncityhoa.org/events/office-closed-christmas-2
@@ -156,8 +156,8 @@ BEGIN:VEVENT
 SUMMARY:Office Closed - Independence Day
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
-DTSTAMP:20261219T160221Z
-UID:7364078681525570911@suncity-events
+DTSTAMP:20261220T161803Z
+UID:5947111300427421651@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/office-closed-independen
  ce-day-3
 URL:https://suncityhoa.org/events/office-closed-independence-day-3
@@ -166,8 +166,8 @@ BEGIN:VEVENT
 SUMMARY:Office Closed - Labor Day
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
-DTSTAMP:20261219T160226Z
-UID:6731566738998700241@suncity-events
+DTSTAMP:20261220T161807Z
+UID:5091632212378039031@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/office-closed-labor-day-
  4
 URL:https://suncityhoa.org/events/office-closed-labor-day-4
@@ -176,8 +176,8 @@ BEGIN:VEVENT
 SUMMARY:Office Closed - Memorial Day
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
-DTSTAMP:20261219T160232Z
-UID:5407657394953313023@suncity-events
+DTSTAMP:20261220T161810Z
+UID:7625158031306529704@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/office-closed-memorial-d
  ay-4
 URL:https://suncityhoa.org/events/office-closed-memorial-day-4
@@ -186,8 +186,8 @@ BEGIN:VEVENT
 SUMMARY:Office Closed - New Years Day
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261219T160234Z
-UID:7895051007464956202@suncity-events
+DTSTAMP:20261220T161811Z
+UID:2649723223435105759@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/office-closed-new-years-
  day
 URL:https://suncityhoa.org/events/office-closed-new-years-day
@@ -196,8 +196,8 @@ BEGIN:VEVENT
 SUMMARY:Office Closed - New Years Day
 DTSTART;VALUE=DATE:20271231
 DTEND;VALUE=DATE:20280101
-DTSTAMP:20261219T160236Z
-UID:8486599591145879337@suncity-events
+DTSTAMP:20261220T161812Z
+UID:3505483954183272947@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/office-closed-new-years-
  day-2
 URL:https://suncityhoa.org/events/office-closed-new-years-day-2
@@ -206,8 +206,8 @@ BEGIN:VEVENT
 SUMMARY:Office Closed - President's Day
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-DTSTAMP:20261219T160239Z
-UID:7688926604011550023@suncity-events
+DTSTAMP:20261220T161815Z
+UID:3065159907603743518@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/office-closed-presidents
  -day-3
 URL:https://suncityhoa.org/events/office-closed-presidents-day-3
@@ -216,8 +216,8 @@ BEGIN:VEVENT
 SUMMARY:Office Closed - Thanksgiving
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271127
-DTSTAMP:20261219T160245Z
-UID:3885496984976122303@suncity-events
+DTSTAMP:20261220T161817Z
+UID:9143871800919374645@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/office-closed-thanksgivi
  ng-4
 URL:https://suncityhoa.org/events/office-closed-thanksgiving-4
@@ -226,8 +226,8 @@ BEGIN:VEVENT
 SUMMARY:Office Closed - Veterans Day
 DTSTART;VALUE=DATE:20271111
 DTEND;VALUE=DATE:20271112
-DTSTAMP:20261219T160249Z
-UID:7265911722879536375@suncity-events
+DTSTAMP:20261220T161819Z
+UID:8085958585413869755@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/office-closed-veterans-d
  ay-2
 URL:https://suncityhoa.org/events/office-closed-veterans-day-2
@@ -236,8 +236,8 @@ BEGIN:VEVENT
 SUMMARY:SCHOA Annual Meeting
 DTSTART:20270112T100000
 DTEND:20270112T113000
-DTSTAMP:20261219T160321Z
-UID:401895453138512709@suncity-events
+DTSTAMP:20261220T161835Z
+UID:4295307966336692338@suncity-events
 DESCRIPTION:Source: https://suncityhoa.org/events/schoa-annual-meeting-4
 URL:https://suncityhoa.org/events/schoa-annual-meeting-4
 END:VEVENT
